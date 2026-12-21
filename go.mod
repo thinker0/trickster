@@ -25,7 +25,7 @@ require (
 	github.com/influxdata/influxdb v1.13.1
 	github.com/influxdata/influxql v1.4.1
 	github.com/jackc/pgx/v5 v5.11.0
-	github.com/klauspost/compress v1.20.1
+	github.com/klauspost/compress v1.20.2
 	github.com/libdns/cloudflare v0.2.2
 	github.com/libdns/rfc2136 v1.0.1
 	github.com/libdns/route53 v1.6.2
